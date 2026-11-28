@@ -1,3 +1,234 @@
-2026/11/28-05:14:31.565 5af63b Reusing MANIFEST /Users/devesh/Documents/Antigravity/Automation/zenclass_guvi/.browser_profile/Default/Session Storage/MANIFEST-000001
-2026/11/28-05:14:31.565 5af63b Recovering log #623
-2026/11/28-05:14:31.565 5af63b Reusing old log /Users/devesh/Documents/Antigravity/Automation/zenclass_guvi/.browser_profile/Default/Session Storage/000623.log 
+2026/11/28-05:33:07.937 5b7e67 Reusing MANIFEST /Users/devesh/Documents/Antigravity/Automation/zenclass_guvi/.browser_profile/Default/Session Storage/MANIFEST-000001
+2026/11/28-05:33:07.937 5b7e67 Recovering log #623
+2026/11/28-05:33:07.937 5b7e67 Reusing old log /Users/devesh/Documents/Antigravity/Automation/zenclass_guvi/.browser_profile/Default/Session Storage/000623.log 
+2026/11/28-05:39:07.940 5b7e6d Level-0 table #627: started
+2026/11/28-05:39:07.945 5b7e6d Level-0 table #627: 19967 bytes OK
+2026/11/28-05:39:07.950 5b7e6d Delete type=0 #623
+2026/11/28-06:05:07.895 5b7e6c Level-0 table #629: started
+2026/11/28-06:05:07.903 5b7e6c Level-0 table #629: 11300 bytes OK
+2026/11/28-06:05:07.907 5b7e6c Delete type=0 #626
+2026/11/28-06:27:17.184 5b7e6c Level-0 table #631: started
+2026/11/28-06:27:17.185 5b7e6c Level-0 table #631: 14006 bytes OK
+2026/11/28-06:27:17.187 5b7e6c Delete type=0 #628
+2026/11/28-06:41:34.273 5b7e6c Level-0 table #633: started
+2026/11/28-06:41:34.278 5b7e6c Level-0 table #633: 22954 bytes OK
+2026/11/28-06:41:34.282 5b7e6c Delete type=0 #630
+2026/11/28-06:41:34.284 5b7e6c Compacting 4@0 + 1@1 files
+2026/11/28-06:41:34.293 5b7e6c Generated table #634@0: 6196 keys, 93858 bytes
+2026/11/28-06:41:34.293 5b7e6c Compacted 4@0 + 1@1 files => 93858 bytes
+2026/11/28-06:41:34.296 5b7e6c compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/11/28-06:41:34.296 5b7e6c Delete type=2 #629
+2026/11/28-06:41:34.296 5b7e6c Delete type=2 #633
+2026/11/28-06:41:34.296 5b7e6c Delete type=2 #627
+2026/11/28-06:41:34.296 5b7e6c Delete type=2 #631
+2026/11/28-06:41:34.296 5b7e6c Delete type=2 #624
+2026/11/28-07:09:24.111 5b7e6c Level-0 table #636: started
+2026/11/28-07:09:24.115 5b7e6c Level-0 table #636: 21284 bytes OK
+2026/11/28-07:09:24.119 5b7e6c Delete type=0 #632
+2026/11/28-07:27:02.277 5b7e6c Level-0 table #638: started
+2026/11/28-07:27:02.282 5b7e6c Level-0 table #638: 21192 bytes OK
+2026/11/28-07:27:02.288 5b7e6c Delete type=0 #635
+2026/11/28-07:42:07.938 5b7e6c Level-0 table #640: started
+2026/11/28-07:42:07.943 5b7e6c Level-0 table #640: 22340 bytes OK
+2026/11/28-07:42:07.946 5b7e6c Delete type=0 #637
+2026/11/28-07:51:12.694 5b7e6c Level-0 table #642: started
+2026/11/28-07:51:12.697 5b7e6c Level-0 table #642: 20609 bytes OK
+2026/11/28-07:51:12.700 5b7e6c Delete type=0 #639
+2026/11/28-07:51:12.701 5b7e6c Compacting 4@0 + 1@1 files
+2026/11/28-07:51:12.708 5b7e6c Generated table #643@0: 6257 keys, 95579 bytes
+2026/11/28-07:51:12.708 5b7e6c Compacted 4@0 + 1@1 files => 95579 bytes
+2026/11/28-07:51:12.709 5b7e6c compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/11/28-07:51:12.710 5b7e6c Delete type=2 #638
+2026/11/28-07:51:12.710 5b7e6c Delete type=2 #634
+2026/11/28-07:51:12.710 5b7e6c Delete type=2 #636
+2026/11/28-07:51:12.710 5b7e6c Delete type=2 #642
+2026/11/28-07:51:12.710 5b7e6c Delete type=2 #640
+2026/11/28-08:10:07.905 5b7e6d Level-0 table #645: started
+2026/11/28-08:10:07.911 5b7e6d Level-0 table #645: 22324 bytes OK
+2026/11/28-08:10:07.916 5b7e6d Delete type=0 #641
+2026/11/28-08:24:07.928 5b7e6c Level-0 table #647: started
+2026/11/28-08:24:07.935 5b7e6c Level-0 table #647: 19987 bytes OK
+2026/11/28-08:24:07.939 5b7e6c Delete type=0 #644
+2026/11/28-08:34:47.222 5b7e6c Level-0 table #649: started
+2026/11/28-08:34:47.227 5b7e6c Level-0 table #649: 20908 bytes OK
+2026/11/28-08:34:47.236 5b7e6c Delete type=0 #646
+2026/11/28-08:44:07.945 5b7e6c Level-0 table #651: started
+2026/11/28-08:44:07.951 5b7e6c Level-0 table #651: 21652 bytes OK
+2026/11/28-08:44:07.954 5b7e6c Delete type=0 #648
+2026/11/28-08:44:07.955 5b7e6c Compacting 4@0 + 1@1 files
+2026/11/28-08:44:07.961 5b7e6c Generated table #652@0: 6298 keys, 96823 bytes
+2026/11/28-08:44:07.961 5b7e6c Compacted 4@0 + 1@1 files => 96823 bytes
+2026/11/28-08:44:07.962 5b7e6c compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/11/28-08:44:07.962 5b7e6c Delete type=2 #649
+2026/11/28-08:44:07.962 5b7e6c Delete type=2 #645
+2026/11/28-08:44:07.962 5b7e6c Delete type=2 #651
+2026/11/28-08:44:07.962 5b7e6c Delete type=2 #647
+2026/11/28-08:44:07.962 5b7e6c Delete type=2 #643
+2026/11/28-09:14:27.289 5b7e6c Level-0 table #654: started
+2026/11/28-09:14:27.293 5b7e6c Level-0 table #654: 19386 bytes OK
+2026/11/28-09:14:27.298 5b7e6c Delete type=0 #650
+2026/11/28-09:26:09.220 5b7e6c Level-0 table #656: started
+2026/11/28-09:26:09.225 5b7e6c Level-0 table #656: 20789 bytes OK
+2026/11/28-09:26:09.228 5b7e6c Delete type=0 #653
+2026/11/28-09:34:07.917 5b7e6c Level-0 table #658: started
+2026/11/28-09:34:07.924 5b7e6c Level-0 table #658: 20900 bytes OK
+2026/11/28-09:34:07.928 5b7e6c Delete type=0 #655
+2026/11/28-09:44:35.844 5b7e6c Level-0 table #660: started
+2026/11/28-09:44:35.850 5b7e6c Level-0 table #660: 21332 bytes OK
+2026/11/28-09:44:35.854 5b7e6c Delete type=0 #657
+2026/11/28-09:44:35.855 5b7e6c Compacting 4@0 + 1@1 files
+2026/11/28-09:44:35.866 5b7e6c Generated table #661@0: 6343 keys, 98018 bytes
+2026/11/28-09:44:35.866 5b7e6c Compacted 4@0 + 1@1 files => 98018 bytes
+2026/11/28-09:44:35.868 5b7e6c compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/11/28-09:44:35.869 5b7e6c Delete type=2 #658
+2026/11/28-09:44:35.869 5b7e6c Delete type=2 #660
+2026/11/28-09:44:35.869 5b7e6c Delete type=2 #652
+2026/11/28-09:44:35.869 5b7e6c Delete type=2 #656
+2026/11/28-09:44:35.869 5b7e6c Delete type=2 #654
+2026/11/28-09:54:46.830 5b7e6c Level-0 table #663: started
+2026/11/28-09:54:46.836 5b7e6c Level-0 table #663: 21870 bytes OK
+2026/11/28-09:54:46.839 5b7e6c Delete type=0 #659
+2026/11/28-10:05:08.321 5b7e6c Level-0 table #665: started
+2026/11/28-10:05:08.324 5b7e6c Level-0 table #665: 22926 bytes OK
+2026/11/28-10:05:08.326 5b7e6c Delete type=0 #662
+2026/11/28-10:12:07.916 5b7e6c Level-0 table #667: started
+2026/11/28-10:12:07.920 5b7e6c Level-0 table #667: 23278 bytes OK
+2026/11/28-10:12:07.923 5b7e6c Delete type=0 #664
+2026/11/28-10:18:41.133 5b7e67 Level-0 table #669: started
+2026/11/28-10:18:41.138 5b7e67 Level-0 table #669: 24007 bytes OK
+2026/11/28-10:18:41.142 5b7e67 Delete type=0 #666
+2026/11/28-10:18:41.143 5b7e67 Compacting 4@0 + 1@1 files
+2026/11/28-10:18:41.153 5b7e67 Generated table #670@0: 6375 keys, 99061 bytes
+2026/11/28-10:18:41.153 5b7e67 Compacted 4@0 + 1@1 files => 99061 bytes
+2026/11/28-10:18:41.156 5b7e67 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/11/28-10:18:41.156 5b7e67 Delete type=2 #665
+2026/11/28-10:18:41.156 5b7e67 Delete type=2 #667
+2026/11/28-10:18:41.156 5b7e67 Delete type=2 #663
+2026/11/28-10:18:41.156 5b7e67 Delete type=2 #661
+2026/11/28-10:18:41.156 5b7e67 Delete type=2 #669
+2026/11/28-10:23:58.438 5b7e6c Level-0 table #672: started
+2026/11/28-10:23:58.440 5b7e6c Level-0 table #672: 19796 bytes OK
+2026/11/28-10:23:58.442 5b7e6c Delete type=0 #668
+2026/11/28-10:33:50.015 5b7e6c Level-0 table #674: started
+2026/11/28-10:33:50.017 5b7e6c Level-0 table #674: 20417 bytes OK
+2026/11/28-10:33:50.018 5b7e6c Delete type=0 #671
+2026/11/28-10:40:48.881 5b7e6c Level-0 table #676: started
+2026/11/28-10:40:48.892 5b7e6c Level-0 table #676: 20489 bytes OK
+2026/11/28-10:40:48.896 5b7e6c Delete type=0 #673
+2026/11/28-10:47:52.882 5b7e6c Level-0 table #678: started
+2026/11/28-10:47:52.885 5b7e6c Level-0 table #678: 21069 bytes OK
+2026/11/28-10:47:52.887 5b7e6c Delete type=0 #675
+2026/11/28-10:47:52.888 5b7e6c Compacting 4@0 + 1@1 files
+2026/11/28-10:47:52.895 5b7e6c Generated table #679@0: 6398 keys, 99771 bytes
+2026/11/28-10:47:52.895 5b7e6c Compacted 4@0 + 1@1 files => 99771 bytes
+2026/11/28-10:47:52.897 5b7e6c compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/11/28-10:47:52.897 5b7e6c Delete type=2 #670
+2026/11/28-10:47:52.897 5b7e6c Delete type=2 #672
+2026/11/28-10:47:52.897 5b7e6c Delete type=2 #676
+2026/11/28-10:47:52.897 5b7e6c Delete type=2 #674
+2026/11/28-10:47:52.897 5b7e6c Delete type=2 #678
+2026/11/28-10:55:14.738 5b7e6c Level-0 table #681: started
+2026/11/28-10:55:14.747 5b7e6c Level-0 table #681: 21519 bytes OK
+2026/11/28-10:55:14.750 5b7e6c Delete type=0 #677
+2026/11/28-11:01:07.944 5b7e67 Level-0 table #683: started
+2026/11/28-11:01:07.948 5b7e67 Level-0 table #683: 21669 bytes OK
+2026/11/28-11:01:07.951 5b7e67 Delete type=0 #680
+2026/11/28-11:07:27.106 5b7e6c Level-0 table #685: started
+2026/11/28-11:07:27.117 5b7e6c Level-0 table #685: 22091 bytes OK
+2026/11/28-11:07:27.126 5b7e6c Delete type=0 #682
+2026/11/28-11:11:07.952 5b7e6d Level-0 table #687: started
+2026/11/28-11:11:07.956 5b7e6d Level-0 table #687: 22329 bytes OK
+2026/11/28-11:11:07.961 5b7e6d Delete type=0 #684
+2026/11/28-11:11:07.962 5b7e6d Compacting 4@0 + 1@1 files
+2026/11/28-11:11:07.972 5b7e6d Generated table #688@0: 6424 keys, 100420 bytes
+2026/11/28-11:11:07.972 5b7e6d Compacted 4@0 + 1@1 files => 100420 bytes
+2026/11/28-11:11:07.973 5b7e6d compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/11/28-11:11:07.974 5b7e6d Delete type=2 #679
+2026/11/28-11:11:07.974 5b7e6d Delete type=2 #687
+2026/11/28-11:11:07.974 5b7e6d Delete type=2 #685
+2026/11/28-11:11:07.974 5b7e6d Delete type=2 #681
+2026/11/28-11:11:07.974 5b7e6d Delete type=2 #683
+2026/11/28-11:18:07.936 5b7e6c Level-0 table #690: started
+2026/11/28-11:18:07.941 5b7e6c Level-0 table #690: 22845 bytes OK
+2026/11/28-11:18:07.946 5b7e6c Delete type=0 #686
+2026/11/28-11:33:27.381 5b7e6c Level-0 table #692: started
+2026/11/28-11:33:27.387 5b7e6c Level-0 table #692: 23317 bytes OK
+2026/11/28-11:33:27.395 5b7e6c Delete type=0 #689
+2026/11/28-11:38:07.937 5b7e67 Level-0 table #694: started
+2026/11/28-11:38:07.943 5b7e67 Level-0 table #694: 23831 bytes OK
+2026/11/28-11:38:07.949 5b7e67 Delete type=0 #691
+2026/11/28-11:44:07.940 5ba8b3 Level-0 table #696: started
+2026/11/28-11:44:07.945 5ba8b3 Level-0 table #696: 24292 bytes OK
+2026/11/28-11:44:07.950 5ba8b3 Delete type=0 #693
+2026/11/28-11:44:07.951 5ba8b3 Compacting 4@0 + 1@1 files
+2026/11/28-11:44:07.960 5ba8b3 Generated table #697@0: 6457 keys, 101323 bytes
+2026/11/28-11:44:07.960 5ba8b3 Compacted 4@0 + 1@1 files => 101323 bytes
+2026/11/28-11:44:07.962 5ba8b3 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/11/28-11:44:07.963 5ba8b3 Delete type=2 #688
+2026/11/28-11:44:07.963 5ba8b3 Delete type=2 #692
+2026/11/28-11:44:07.963 5ba8b3 Delete type=2 #690
+2026/11/28-11:44:07.963 5ba8b3 Delete type=2 #694
+2026/11/28-11:44:07.963 5ba8b3 Delete type=2 #696
+2026/11/28-11:53:07.948 5b7e6d Level-0 table #699: started
+2026/11/28-11:53:07.953 5b7e6d Level-0 table #699: 24813 bytes OK
+2026/11/28-11:53:07.960 5b7e6d Delete type=0 #695
+2026/11/28-11:59:07.948 5b7e6c Level-0 table #701: started
+2026/11/28-11:59:07.954 5b7e6c Level-0 table #701: 25510 bytes OK
+2026/11/28-11:59:07.959 5b7e6c Delete type=0 #698
+2026/11/28-12:07:07.929 5b7e6c Level-0 table #703: started
+2026/11/28-12:07:07.931 5b7e6c Level-0 table #703: 26090 bytes OK
+2026/11/28-12:07:07.933 5b7e6c Delete type=0 #700
+2026/11/28-12:13:33.279 5b7e6c Level-0 table #705: started
+2026/11/28-12:13:33.292 5b7e6c Level-0 table #705: 20121 bytes OK
+2026/11/28-12:13:33.297 5b7e6c Delete type=0 #702
+2026/11/28-12:13:33.299 5b7e6c Compacting 4@0 + 1@1 files
+2026/11/28-12:13:33.310 5b7e6c Generated table #706@0: 6490 keys, 102336 bytes
+2026/11/28-12:13:33.310 5b7e6c Compacted 4@0 + 1@1 files => 102336 bytes
+2026/11/28-12:13:33.312 5b7e6c compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/11/28-12:13:33.313 5b7e6c Delete type=2 #705
+2026/11/28-12:13:33.313 5b7e6c Delete type=2 #699
+2026/11/28-12:13:33.313 5b7e6c Delete type=2 #703
+2026/11/28-12:13:33.313 5b7e6c Delete type=2 #701
+2026/11/28-12:13:33.313 5b7e6c Delete type=2 #697
+2026/11/28-12:18:10.426 5b7e6c Level-0 table #708: started
+2026/11/28-12:18:10.431 5b7e6c Level-0 table #708: 20329 bytes OK
+2026/11/28-12:18:10.435 5b7e6c Delete type=0 #704
+2026/11/28-12:22:41.478 5b7e6c Level-0 table #710: started
+2026/11/28-12:22:41.483 5b7e6c Level-0 table #710: 27027 bytes OK
+2026/11/28-12:22:41.487 5b7e6c Delete type=0 #707
+2026/11/28-12:30:32.494 5b7e6c Level-0 table #712: started
+2026/11/28-12:30:32.503 5b7e6c Level-0 table #712: 20722 bytes OK
+2026/11/28-12:30:32.507 5b7e6c Delete type=0 #709
+2026/11/28-12:34:03.233 5b7e6c Level-0 table #714: started
+2026/11/28-12:34:03.240 5b7e6c Level-0 table #714: 20795 bytes OK
+2026/11/28-12:34:03.244 5b7e6c Delete type=0 #711
+2026/11/28-12:34:03.245 5b7e6c Compacting 4@0 + 1@1 files
+2026/11/28-12:34:03.256 5b7e6c Generated table #715@0: 6508 keys, 102904 bytes
+2026/11/28-12:34:03.256 5b7e6c Compacted 4@0 + 1@1 files => 102904 bytes
+2026/11/28-12:34:03.258 5b7e6c compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/11/28-12:34:03.259 5b7e6c Delete type=2 #710
+2026/11/28-12:34:03.259 5b7e6c Delete type=2 #712
+2026/11/28-12:34:03.259 5b7e6c Delete type=2 #706
+2026/11/28-12:34:03.259 5b7e6c Delete type=2 #714
+2026/11/28-12:34:03.259 5b7e6c Delete type=2 #708
+2026/11/28-12:40:34.443 5b7e6c Level-0 table #717: started
+2026/11/28-12:40:34.452 5b7e6c Level-0 table #717: 21188 bytes OK
+2026/11/28-12:40:34.456 5b7e6c Delete type=0 #713
+2026/11/28-12:46:58.144 5b7e6c Level-0 table #719: started
+2026/11/28-12:46:58.153 5b7e6c Level-0 table #719: 21444 bytes OK
+2026/11/28-12:46:58.159 5b7e6c Delete type=0 #716
+2026/11/28-12:50:23.502 5b7e6c Level-0 table #721: started
+2026/11/28-12:50:23.507 5b7e6c Level-0 table #721: 21758 bytes OK
+2026/11/28-12:50:23.509 5b7e6c Delete type=0 #718
+2026/11/28-12:58:59.337 5b7e6c Level-0 table #723: started
+2026/11/28-12:58:59.348 5b7e6c Level-0 table #723: 22144 bytes OK
+2026/11/28-12:58:59.352 5b7e6c Delete type=0 #720
+2026/11/28-12:58:59.355 5b7e6c Compacting 4@0 + 1@1 files
+2026/11/28-12:58:59.361 5b7e6c Generated table #724@0: 6525 keys, 103546 bytes
+2026/11/28-12:58:59.361 5b7e6c Compacted 4@0 + 1@1 files => 103546 bytes
+2026/11/28-12:58:59.362 5b7e6c compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/11/28-12:58:59.363 5b7e6c Delete type=2 #717
+2026/11/28-12:58:59.363 5b7e6c Delete type=2 #715
+2026/11/28-12:58:59.363 5b7e6c Delete type=2 #719
+2026/11/28-12:58:59.363 5b7e6c Delete type=2 #723
+2026/11/28-12:58:59.363 5b7e6c Delete type=2 #721

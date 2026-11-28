@@ -1,54 +1,53 @@
 {
-  "verified_at": "2026-11-27T08:03:30.467027+00:00",
-  "paid_worker_quota_used": 0,
+  "verified_at": "2026-11-28T07:32:44.374932+00:00",
   "saved_solution_files": {
-    "codekata": 1924,
-    "webkata": 252,
-    "sqlkata": 71,
-    "fixthecode": 43
+    "codekata": 1970,
+    "webkata": 272,
+    "sqlkata": 78,
+    "fixthecode": 47
   },
   "dashboards": {
     "codekata": {
-      "solved_pct": "90.88%",
-      "attempted_pct": "99.91%",
-      "easy_pct": "92.43%",
-      "medium_pct": "89.84%",
-      "hard_pct": "90.09%",
+      "solved_pct": "93.03%",
+      "attempted_pct": "99.95%",
+      "easy_pct": "95.19%",
+      "medium_pct": "91.41%",
+      "hard_pct": "92.29%",
       "screenshot": "/Users/devesh/Documents/Antigravity/Automation/zenclass_guvi/screenshots/verified_codekata_dashboard.png",
-      "verified_solved_count": 1982,
+      "verified_solved_count": 2029,
       "language_breakdown": {
-        "PYTHON 3": 1274,
-        "JAVA 8": 337,
-        "C": 269,
-        "JAVA": 53,
-        "C++": 38,
+        "PYTHON 3": 1294,
+        "JAVA 8": 350,
+        "C": 280,
+        "JAVA": 54,
+        "C++": 40,
         "EXISTING": 11
       }
     },
     "webkata": {
-      "solved_pct": "89.16%",
+      "solved_pct": "96.5%",
       "attempted_pct": "100%",
-      "easy_pct": "88.89%",
-      "medium_pct": "93.2%",
-      "hard_pct": "71.43%",
+      "easy_pct": "94.44%",
+      "medium_pct": "99.03%",
+      "hard_pct": "100%",
       "screenshot": "/Users/devesh/Documents/Antigravity/Automation/zenclass_guvi/screenshots/verified_webkata_dashboard.png",
       "tracks": {
-        "HTML": "85/92",
-        "CSS": "113/133",
-        "JavaScript": "28/30",
-        "Bootstrap": "40/46"
+        "HTML": "90/92",
+        "CSS": "125/133",
+        "JavaScript": "30/30",
+        "Bootstrap": "45/46"
       }
     },
     "sqlkata": {
-      "solved_pct": "69.72%",
+      "solved_pct": "76.15%",
       "attempted_pct": "100%",
-      "easy_pct": "68.75%",
-      "medium_pct": "70.27%",
+      "easy_pct": "76.56%",
+      "medium_pct": "75.68%",
       "hard_pct": "75%",
       "screenshot": "/Users/devesh/Documents/Antigravity/Automation/zenclass_guvi/screenshots/verified_sqlkata_dashboard.png"
     },
     "fixthecode": {
-      "solved_pct": "90%",
+      "solved_pct": "100%",
       "attempted_pct": "100%",
       "easy_pct": "",
       "medium_pct": "",
@@ -65,7 +64,7 @@
       "completed_tasks": 10,
       "pending_graded_assessments_refused": 5,
       "closed_superseded_cct": 1,
-      "screenshot": "/Users/devesh/Documents/Antigravity/Automation/zenclass_guvi/screenshots/verified_zenclass_tasks.png"
+      "screenshot": "/Users/devesh/Documents/Antigravity/Automation/zenclass_guvi/screenshots/live_zenclass_tasks_audit.png"
     }
   }
 }
