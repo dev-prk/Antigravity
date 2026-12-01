@@ -1,0 +1,11 @@
+{
+  "run_id": "1a1e4b05dff1",
+  "timestamp": "2026-12-01T07:15:11.984171+00:00",
+  "prompt_version": "v1_minimal",
+  "deliveries_evaluated": 40,
+  "factual_accuracy": 1.0,
+  "avg_fluency_score": 3.902,
+  "avg_excitement_score": 3.65,
+  "avg_judge_score": 3.776,
+  "avg_event_to_audio_latency_s": 0.0055
+}
